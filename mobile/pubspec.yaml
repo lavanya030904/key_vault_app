@@ -1,0 +1,25 @@
+name: key_vault_app          # <--- REQUIRED FIELD!
+description: A secure key vault Flutter application
+publish_to: 'none'           # Remove this if publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  flutter_secure_storage: ^10.0.0-beta.4
+  provider: ^6.1.0
+  encrypt: ^5.0.1
+  qr_flutter: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
